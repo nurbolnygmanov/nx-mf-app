@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/custom-mfe"
+    },
+    {
+      "path": "./apps/products-e2e"
+    },
+    {
+      "path": "./apps/products"
     }
   ]
 }
